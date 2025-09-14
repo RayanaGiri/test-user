@@ -1,1 +1,1 @@
-this is my ci cd project
+this is my cicd project
