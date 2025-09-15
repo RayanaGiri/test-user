@@ -1,0 +1,9 @@
+This is my feature branch file 
+1s
+cd path/to/your/project
+
+
+
+git checkout feature1
+touch file1
+git add file1
